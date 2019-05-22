@@ -15,3 +15,9 @@
 ![https://i.postimg.cc/CxLMmR62/ure-Wiz350.png](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
 
 ![https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png](https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png)
+
+![https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
+
+![https://i.postimg.cc/5tDzFhSn/ure-Wiz355.png](https://i.postimg.cc/5tDzFhSn/ure-Wiz355.png)
+
+![https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png](https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png)
