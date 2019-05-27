@@ -13,7 +13,7 @@
 *         EntropyCrop
 *         Flip
 *         Gamma
-*         GaussianSharpen
+* [GaussianSharpen](https://i.postimg.cc/P5gQ3vB8/iiio.jpg)
 *         Halftone
 *         Rotate
 *         RotateBounded
