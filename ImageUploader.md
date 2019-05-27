@@ -7,7 +7,7 @@
 * Upload images extracted from pdf file
 * Upload video multi thumbnails image
 * Upload website capture image
-* Upload banner image
+* [Upload banner image](https://i.postimg.cc/pXXvNznM/656.png)
 * [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
 * [Upload extracted video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
 * [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
@@ -33,7 +33,7 @@
 
 ![https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
 
-![https://i.postimg.cc/5tDzFhSn/ure-Wiz355.png](https://i.postimg.cc/5tDzFhSn/ure-Wiz355.png)
+![https://i.postimg.cc/pXXvNznM/656.png](https://i.postimg.cc/pXXvNznM/656.png)
 
 ![https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png](https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png)
 
