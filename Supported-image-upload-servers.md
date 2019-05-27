@@ -1,0 +1,15 @@
+*         Imgur
+*         PostImages
+*         PasteBoard
+*         ImgBB
+*         SafeFieryMe
+*         VGY
+*         ImgSafe
+*         PicIjo
+*         LightPics
+*         ForumBilder
+*         Gifyu
+*         Cuntuku
+*         Corgi
+*         Imgpile
+*         SitePictures
