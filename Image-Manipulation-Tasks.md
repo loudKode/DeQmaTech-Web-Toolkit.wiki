@@ -28,3 +28,5 @@
 *         Pixelate
 *         Alpha
 *         BitDepth
+
+![https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png](https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png)
