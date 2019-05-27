@@ -1,7 +1,7 @@
 * [Hue](https://i.postimg.cc/fWV6X9rM/33.jpg)
 * [Format](https://i.postimg.cc/XqZSYZT7/sd.jpg)
 * [Filter](https://i.postimg.cc/rsVVqCT6/imageprocessor.jpg)
-*         Resize
+* [Resize](https://i.postimg.cc/1zK6BBJ2/imageprocessor.jpg)
 *         Watermark
 *         ReplaceColor
 *         Contrast
