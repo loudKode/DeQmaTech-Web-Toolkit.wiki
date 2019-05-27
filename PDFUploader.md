@@ -1,3 +1,11 @@
+
+* Upload local PDFs
+* Upload remote PDFs
+* Upload PDFs folder
+* [Upload cloud PDFs](https://i.postimg.cc/Fs5wVchQ/343.png)
+* [Upload PDFs extracted from a webpage](https://i.postimg.cc/8PLRSgRv/ure-Wiz403.png)
+
+
 ![https://i.postimg.cc/3JGBxvTd/ure-Wiz405.png](https://i.postimg.cc/3JGBxvTd/ure-Wiz405.png)
 
 ![https://i.postimg.cc/bvyHgV2t/ure-Wiz401.png](https://i.postimg.cc/bvyHgV2t/ure-Wiz401.png)
