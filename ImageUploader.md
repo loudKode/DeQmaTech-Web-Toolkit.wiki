@@ -1,7 +1,7 @@
 * Upload local images
 * Upload remote images
 * Upload images folder
-* Upload cloud images
+* [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png)
 * [Upload images extracted from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 * Upload images extracted from zip file (supported zip,rar,7z,tar)
 * [Upload images extracted from pdf file](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
@@ -20,10 +20,8 @@
 ![https://i.postimg.cc/yY8TKPJY/ure-Wiz345.png](https://i.postimg.cc/yY8TKPJY/ure-Wiz345.png)
 
 ![https://i.postimg.cc/QdLVmNrG/ure-Wiz346.png](https://i.postimg.cc/QdLVmNrG/ure-Wiz346.png)
-
-![https://i.postimg.cc/bvVZQxyL/ure-Wiz347.png](https://i.postimg.cc/bvVZQxyL/ure-Wiz347.png)
-
-![https://i.postimg.cc/Jz10v6tP/ure-Wiz348.png](https://i.postimg.cc/Jz10v6tP/ure-Wiz348.png)
+* cloud
+![https://i.postimg.cc/Fs5wVchQ/343.png](https://i.postimg.cc/Fs5wVchQ/343.png)
 webpage
 ![https://i.postimg.cc/fynTK567/ure-Wiz349.png](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 * pdf
