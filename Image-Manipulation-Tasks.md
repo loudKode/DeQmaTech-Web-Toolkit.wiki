@@ -5,10 +5,10 @@
 *         Watermark
 *         ReplaceColor
 *         Contrast
-*         Brightness
+* [Brightness](https://i.postimg.cc/pr3RtQcB/ff.jpg)
 * [BackgroundColor](https://i.postimg.cc/hGWs7Fx8/kk.jpg)
 *         GaussianBlur
-*         Constrain
+* [Constrain](https://i.postimg.cc/vmX1wjrL/tt.jpg)
 *         Crop
 *         EntropyCrop
 *         Flip
