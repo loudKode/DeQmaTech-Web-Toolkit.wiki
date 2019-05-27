@@ -26,19 +26,19 @@
 ![https://i.postimg.cc/Jz10v6tP/ure-Wiz348.png](https://i.postimg.cc/Jz10v6tP/ure-Wiz348.png)
 webpage
 ![https://i.postimg.cc/fynTK567/ure-Wiz349.png](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
-pdf
+* pdf
 ![https://i.postimg.cc/CxLMmR62/ure-Wiz350.png](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
-Manipulation
+* Manipulation
 ![https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png](https://i.postimg.cc/B6DJXHXj/ure-Wiz351.png)
-url2img
+* url2img
 ![https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
-banner
+* banner
 ![https://i.postimg.cc/pXXvNznM/656.png](https://i.postimg.cc/pXXvNznM/656.png)
-gallery
+* gallery
 ![https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png](https://i.postimg.cc/cCBt2ryb/ure-Wiz356.png)
-> thumb
+* thumb
 ![https://i.postimg.cc/Rh3H8cg4/Untitled-16.png](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
-> frames
+* frames
 ![https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
-> gif
+* gif
 ![https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
