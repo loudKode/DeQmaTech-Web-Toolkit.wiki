@@ -17,7 +17,7 @@
 *         Halftone
 *         Rotate
 *         RotateBounded
-*         RoundedCorners
+* [RoundedCorners](https://i.postimg.cc/xCrpz40h/6y.jpg)
 * [Saturation](https://i.postimg.cc/vTsTgbgj/ij.jpg)
 *         Tint
 * [Vignette](https://i.postimg.cc/43shH4zc/ul.jpg)
