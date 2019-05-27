@@ -9,7 +9,7 @@
 * [BackgroundColor](https://i.postimg.cc/hGWs7Fx8/kk.jpg)
 *         GaussianBlur
 * [Constrain](https://i.postimg.cc/vmX1wjrL/tt.jpg)
-*         Crop
+* [Crop](https://i.postimg.cc/8kRByCH7/9oi.jpg)
 *         EntropyCrop
 *         Flip
 *         Gamma
@@ -23,7 +23,7 @@
 * [Vignette](https://i.postimg.cc/43shH4zc/ul.jpg)
 * [Quality](https://i.postimg.cc/xCWH6wky/rf.jpg)
 * [Mask](https://i.postimg.cc/kg0mXwtY/8i.jpg)
-*         Overlay
+* [Overlay](https://i.postimg.cc/QtbCTvQd/7u.jpg)
 *         Resolution
 * [Pixelate](https://i.postimg.cc/LXVDg0Y9/kl.jpg)
 * [Alpha](https://i.postimg.cc/8k6Ctqrf/kk.jpg)
