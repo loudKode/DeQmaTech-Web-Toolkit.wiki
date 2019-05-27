@@ -9,7 +9,7 @@
 * Upload website capture image
 * Upload banner image
 * [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
-* upload extracted video frames
+* [Upload extracted video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
 * [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
 * [Supported image upload servers](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-image-upload-servers)
 * -
