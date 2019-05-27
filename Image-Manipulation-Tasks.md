@@ -2,8 +2,8 @@
 * [Format](https://i.postimg.cc/XqZSYZT7/sd.jpg)
 * [Filter](https://i.postimg.cc/rsVVqCT6/imageprocessor.jpg)
 * [Resize](https://i.postimg.cc/1zK6BBJ2/imageprocessor.jpg)
-*         Watermark
-*         ReplaceColor
+* [Watermark](https://i.postimg.cc/9FT3gZkG/ikj.jpg)
+* [ReplaceColor](https://i.postimg.cc/C1fJMHk7/9i.jpg)
 *         Contrast
 * [Brightness](https://i.postimg.cc/pr3RtQcB/ff.jpg)
 * [BackgroundColor](https://i.postimg.cc/hGWs7Fx8/kk.jpg)
@@ -22,7 +22,7 @@
 *         Tint
 * [Vignette](https://i.postimg.cc/43shH4zc/ul.jpg)
 * [Quality](https://i.postimg.cc/xCWH6wky/rf.jpg)
-*         Mask
+* [Mask](https://i.postimg.cc/kg0mXwtY/8i.jpg)
 *         Overlay
 *         Resolution
 * [Pixelate](https://i.postimg.cc/LXVDg0Y9/kl.jpg)
