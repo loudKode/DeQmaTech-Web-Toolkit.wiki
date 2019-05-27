@@ -18,14 +18,14 @@
 *         Rotate
 *         RotateBounded
 *         RoundedCorners
-*         Saturation
+* [Saturation](https://i.postimg.cc/vTsTgbgj/ij.jpg)
 *         Tint
-*         Vignette
-*         Quality
+* [Vignette](https://i.postimg.cc/43shH4zc/ul.jpg)
+* [Quality](https://i.postimg.cc/xCWH6wky/rf.jpg)
 *         Mask
 *         Overlay
 *         Resolution
-*         Pixelate
+* [Pixelate](https://i.postimg.cc/LXVDg0Y9/kl.jpg)
 * [Alpha](https://i.postimg.cc/8k6Ctqrf/kk.jpg)
 *         BitDepth
 
