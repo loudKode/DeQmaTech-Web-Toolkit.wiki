@@ -13,7 +13,7 @@
 * [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
 * [Supported image upload servers](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-image-upload-servers)
 * -
-![https://i.postimg.cc/Pfgts6V1/ure-Wiz343.png](https://i.postimg.cc/Pfgts6V1/ure-Wiz343.png)
+![https://i.postimg.cc/k4VJPCFz/ure-Wiz421.png](https://i.postimg.cc/k4VJPCFz/ure-Wiz421.png)
 
 ![https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png](https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png)
 
