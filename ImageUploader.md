@@ -1,5 +1,5 @@
 * Upload local images
-* Upload remote images ([Video](https://streamable.com/urjnt))
+* Upload remote images ([Video](https://streamable.com/s/urjnt/ijpghq))
 * Upload images folder
 * [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png)
 * [Upload images extracted from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
