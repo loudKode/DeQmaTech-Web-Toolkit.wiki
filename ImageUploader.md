@@ -1,4 +1,4 @@
-* Upload local images ([Video](https://vimeo.com/340595976))
+* Upload local images ([Video](https://streamable.com/urjnt))
 * Upload remote images
 * Upload images folder
 * [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png)
