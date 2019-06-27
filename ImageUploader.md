@@ -4,12 +4,13 @@
 * [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
 * [Upload images parsed from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 * Upload images from zip archive (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
-* [Upload images extracted from pdf file](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
-* [Upload video multi thumbnails image](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
-* [Upload website capture image](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
+* [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
+* [Upload video thumbnails image](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
+* [Upload captured webpage image](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
 * [Upload banner image](https://i.postimg.cc/pXXvNznM/656.png)
 * [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
 * [Upload extracted video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
+* upload clipboard image
 * [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
 * [Supported image upload servers](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-image-upload-servers)
 * -
