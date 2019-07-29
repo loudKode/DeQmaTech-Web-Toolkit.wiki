@@ -59,13 +59,30 @@
 > * set Margin color bettwen each image in the bannar
 > * set thubnail Output file Extension
 
-* [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
-* [Upload extracted video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
-* upload clipboard image
-* Send images to your personal cloud
-* [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
-* [Supported image upload servers](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-image-upload-servers)
-* -
+* # [GIF Image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
+> add images by creating a gif file
+> > `options:`
+> * set viewing delay
+> * set Quality
+> * set Loop
+> * set Normalize
+
+* # [Video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
+> add images by extracting frames from video file 
+
+* # Clipboard image
+> e.g [Chrome](https://i.postimg.cc/h42Z03X1/ure-Wiz610.png) - [Telegram](https://i.postimg.cc/GtfQnVY0/ure-Wiz611.png)
+
+* # Send images to your personal cloud
+
+* # [Manipulate images](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Image-Manipulation-Tasks)
+
+* # [Supported image upload servers](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-image-upload-servers)
+
+## ScreenShots
+
+***
+
 ![https://i.postimg.cc/k4VJPCFz/ure-Wiz421.png](https://i.postimg.cc/k4VJPCFz/ure-Wiz421.png)
 
 ![https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png](https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png)
