@@ -1,8 +1,9 @@
 * Local image
 > add images from your harddisk/flashdrive/any connected device
 > e.g. "C:\Users\xxx\xxx\xxx.png"
-
-* Upload remote images ([Video](https://streamable.com/s/urjnt/ijpghq))
+* Remote image ([Video](https://streamable.com/s/urjnt/ijpghq))
+> add images links
+> e.g. "https://xxx.com/xxxx.png"
 * Upload images folder
 * [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
 * [Upload images parsed from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
