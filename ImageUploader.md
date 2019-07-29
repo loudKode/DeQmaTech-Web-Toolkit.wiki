@@ -1,15 +1,24 @@
-* Local image
+* # Local image
 > add images from your harddisk/flashdrive/any connected device
 > > e.g. "C:\Users\xxx\xxx\xxx.png"
-* Remote image ([Video](https://streamable.com/s/urjnt/ijpghq))
+* # Remote image ([Video](https://streamable.com/s/urjnt/ijpghq))
 > add images links
 > > e.g. "https://xxx.com/xxxx.png"
-* Folder images
+* # Folder images
 > add images by scarping all images inside selected folder and its supdireies
 > > e.g. "C:\Users\xxx\xxx\"
-* [Cloud image](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
+* # [Cloud image](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
 > importing images located in your cloud account
-* [Upload images parsed from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
+* # [Webpage images](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
+> scarp images from selected webpage url
+> `options:`
+> get image by its "href" url
+> get image by its "src" url
+> get images by its extantion (jpg, png, ....)
+> get images contains spacific keyword in url
+> show images Dimensions
+> filter images results by : hosted domin, width, height, url
+
 * Upload images from zip archive (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
 * [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
 * [Upload video thumbnails image](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
