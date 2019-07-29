@@ -3,9 +3,12 @@
 > > e.g. "C:\Users\xxx\xxx\xxx.png"
 * Remote image ([Video](https://streamable.com/s/urjnt/ijpghq))
 > add images links
-> e.g. "https://xxx.com/xxxx.png"
-* Upload images folder
-* [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
+> > e.g. "https://xxx.com/xxxx.png"
+* Folder images
+> add images by scarping all images inside selected folder and its supdireies
+> > e.g. "C:\Users\xxx\xxx\"
+* [Cloud image](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
+> importing images located in your cloud account
 * [Upload images parsed from a webpage](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 * Upload images from zip archive (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
 * [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
