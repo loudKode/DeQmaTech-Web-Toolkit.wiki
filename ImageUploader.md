@@ -1,14 +1,18 @@
 * # Local image
 > add images from your harddisk/flashdrive/any connected device
 > > e.g. "C:\Users\xxx\xxx\xxx.png"
+
 * # Remote image ([Video](https://streamable.com/s/urjnt/ijpghq))
 > add images links
 > > e.g. "https://xxx.com/xxxx.png"
+
 * # Folder images
 > add images by scarping all images inside selected folder and its supdireies
 > > e.g. "C:\Users\xxx\xxx\"
+
 * # [Cloud image](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
 > importing images located in your cloud account
+
 * # [Webpage images](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 > scarp images from selected webpage url
 > > `options:`
@@ -19,9 +23,21 @@
 > * show images Dimensions
 > * filter images results by : hosted domin, width, height, url
 
-* Upload images from zip archive (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
+* # Zip images (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
+> add images from a zip archive
+
 * [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
-* [Upload video thumbnails image](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
+
+* # [MultiVideoThumbnail](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
+> add images by creating a multi thumbnail image extracted from a selected video file
+> > `options:`
+> * set thumbnail Colmuns count
+> * set thumbnail rows count
+> * set Margin Space bettwen each thumb
+> * set Padding Space bettwen each thumb
+> * set thumbnail file width
+> * set thubnail Output file Extension
+
 * [Upload captured webpage image](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
 * [Upload banner image](https://i.postimg.cc/pXXvNznM/656.png)
 * [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
