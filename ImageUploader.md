@@ -1,4 +1,5 @@
 * Local image
+***
 `add images from your harddisk/flashdrive/any connected device`
 `e.g. "C:\Users\xxx\xxx\xxx.png"`
 
