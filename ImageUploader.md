@@ -26,7 +26,13 @@
 * # Zip images (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
 > add images from a zip archive
 
-* [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
+* # [PDF image](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
+> add images by extracting pdf file pages
+> > `options:`
+> * set output dpi
+> * set output file Extension
+> * select Specific page to be extracted
+> * extract all pages in the selected pdf file
 
 * # [MultiVideoThumbnail](https://i.postimg.cc/Rh3H8cg4/Untitled-16.png)
 > add images by creating a multi thumbnail image extracted from a selected video file
@@ -38,8 +44,21 @@
 > * set thumbnail file width
 > * set thubnail Output file Extension
 
-* [Upload captured webpage image](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
-* [Upload banner image](https://i.postimg.cc/pXXvNznM/656.png)
+* # [Website capture](https://i.postimg.cc/wv3W6YT2/ure-Wiz354.png)
+> add images by capture webpage as image file
+> > `options:`
+> * set output file Quality
+> * set image output file width
+> * set image Output file Extension
+
+* # [Banner image](https://i.postimg.cc/pXXvNznM/656.png)
+> add images by creating a bannar image
+> > `options:`
+> * set bannar Colmuns count
+> * set bannar rows count
+> * set Margin color bettwen each image in the bannar
+> * set thubnail Output file Extension
+
 * [Upload created gif image](https://i.postimg.cc/bvBC2RSj/ure-Wiz400.png)
 * [Upload extracted video frames](https://i.postimg.cc/Gp7NxCNV/ure-Wiz399.png)
 * upload clipboard image
