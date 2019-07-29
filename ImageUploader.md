@@ -1,4 +1,7 @@
-* Upload local images
+* Local image
+`add images from your harddisk/flashdrive/any connected device`
+`e.g. "C:\Users\xxx\xxx\xxx.png"`
+
 * Upload remote images ([Video](https://streamable.com/s/urjnt/ijpghq))
 * Upload images folder
 * [Upload cloud images](https://i.postimg.cc/Fs5wVchQ/343.png) - [(Supported cloud services)](https://github.com/loudKode/DeQmaTech-Web-Toolkit/wiki/Supported-cloud-services)
