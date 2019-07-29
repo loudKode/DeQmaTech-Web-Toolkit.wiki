@@ -12,12 +12,12 @@
 * # [Webpage images](https://i.postimg.cc/fynTK567/ure-Wiz349.png)
 > scarp images from selected webpage url
 > `options:`
-> get image by its "href" url
-> get image by its "src" url
-> get images by its extantion (jpg, png, ....)
-> get images contains spacific keyword in url
-> show images Dimensions
-> filter images results by : hosted domin, width, height, url
+* > get image by its "href" url
+* > get image by its "src" url
+* > get images by its extantion (jpg, png, ....)
+* > get images contains spacific keyword in url
+* > show images Dimensions
+* > filter images results by : hosted domin, width, height, url
 
 * Upload images from zip archive (supported zip,rar,7z,tar) ([Video](https://streamable.com/hrt7y))
 * [Upload extracted pdf pages](https://i.postimg.cc/CxLMmR62/ure-Wiz350.png)
