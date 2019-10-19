@@ -83,7 +83,7 @@
 
 ***
 
-![https://i.postimg.cc/VLVk1Nn4/De-Qma-Tech-Web-Toolkit-nvvd-RJPUw-F.png](https://i.postimg.cc/VLVk1Nn4/De-Qma-Tech-Web-Toolkit-nvvd-RJPUw-F.png)
+![https://i.postimg.cc/nV6GJXDL/De-Qma-Tech-Web-Toolkit-R74o-Nhle-OQ.png](https://i.postimg.cc/nV6GJXDL/De-Qma-Tech-Web-Toolkit-R74o-Nhle-OQ.png)
 
 ![https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png](https://i.postimg.cc/pTgtvTCP/ure-Wiz344.png)
 
