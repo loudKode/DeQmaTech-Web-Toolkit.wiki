@@ -9,7 +9,7 @@
 * - PDFhost.com
 
 1. 1
-![https://i.postimg.cc/3JGBxvTd/ure-Wiz405.png](https://i.postimg.cc/3JGBxvTd/ure-Wiz405.png)
+![https://i.postimg.cc/cHPw0z6z/De-Qma-Tech-Web-Toolkit-77-Yqb81l-DA.png](https://i.postimg.cc/cHPw0z6z/De-Qma-Tech-Web-Toolkit-77-Yqb81l-DA.png)
 
 ![https://i.postimg.cc/bvyHgV2t/ure-Wiz401.png](https://i.postimg.cc/bvyHgV2t/ure-Wiz401.png)
 
